@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+ --color-slate-850: #1e293b;
+ --color-slate-900: #0f172a;
+ --color-slate-950: #020617;
+
+  --color-gold-400: #fbbf24;
+ --color-gold-500: #f59e0b;
+ --color-gold-600: #d97706;
+
+ --font-sans: Inter, sans-serif;
+--font-serif: Playfair Display, serif;
+ 
+}
+
+
+
